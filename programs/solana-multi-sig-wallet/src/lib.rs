@@ -1,8 +1,8 @@
 use anchor_lang::prelude::*;
 
+pub mod errors;
 pub mod instructions;
 pub mod states;
-pub mod errors;
 
 use instructions::*;
 use states::*;
@@ -21,7 +21,7 @@ pub mod solana_multi_sig_wallet {
     pub fn create_transaction(
         ctx: Context<CreateTransaction>,
         instructions: Vec<InstructionData>,
-        description: Option<String>
+        description: Option<String>,
     ) -> Result<()> {
         create_transaction::create_transaction(ctx, instructions, description)?;
         Ok(())
@@ -32,7 +32,9 @@ pub mod solana_multi_sig_wallet {
         Ok(())
     }
 
-    pub fn execute_transaction(ctx: Context<ExecuteTransaction>) -> Result<()> {
+    pub fn execute_transaction<'info>(
+        ctx: Context<'_, '_, '_, 'info, ExecuteTransaction<'info>>,
+    ) -> Result<()> {
         execute_transaction::execute_transaction(ctx)?;
         Ok(())
     }

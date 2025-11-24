@@ -99,23 +99,20 @@ describe("solana-multi-sig-wallet", () => {
 
   it("Creates a transaction proposal", async () => {
 
-    // Create a simple transfer instruction FROM the multisig PDA TO recipient
-    // The multisig PDA will sign via invoke_signed, so isSigner: true
+    const transferIx = SystemProgram.transfer({
+      fromPubkey: multisigPda,    // PDA signer
+      toPubkey: recipient,
+      lamports: 1_000_000,        // any amount you want
+    });
+    
     const instruction = {
-      programId: SystemProgram.programId,
-      accounts: [
-        {
-          pubkey: multisigPda,
-          isSigner: true,  // Will be signed by the multisig PDA
-          isWritable: true,
-        },
-        {
-          pubkey: recipient,
-          isSigner: false,
-          isWritable: true,
-        },
-      ],
-      data: Buffer.from([]),
+      programId: transferIx.programId,
+      accounts: transferIx.keys.map(k => ({
+        pubkey: k.pubkey,
+        isSigner: k.isSigner,
+        isWritable: k.isWritable,
+      })),
+      data: Buffer.from(transferIx.data), 
     };
 
     const description = "Test transfer transaction";
@@ -219,11 +216,9 @@ describe("solana-multi-sig-wallet", () => {
         executor: signer3.publicKey,
       })
       .remainingAccounts([
-        {
-          pubkey: recipient,
-          isSigner: false,
-          isWritable: true,
-        },
+        { pubkey: multisigPda, isWritable: true, isSigner: false },
+        { pubkey: recipient, isWritable: true, isSigner: false },
+        { pubkey: SystemProgram.programId, isWritable: false, isSigner: false }
       ])
       .instruction();
 
