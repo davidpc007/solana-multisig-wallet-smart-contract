@@ -28,13 +28,25 @@ This smart contract implements a multi-signature wallet where transactions requi
 ## 📝 Transaction Examples
 
 ### Create Transaction
-**Signature:** [View on Solscan](https://solscan.io/tx/5BYMKVK75eVUCZjdrVhvVPPQHXGVrRwagGrinGtfPs5E7y1YKyF1wsECqsY4LLSZWumsxJp6u7nVBmsPNetuMRjf?cluster=devnet)
+[![Solscan](https://img.shields.io/badge/View_on_Solscan-5BYMKV...-14F195?style=for-the-badge&logo=solana&logoColor=white)](https://solscan.io/tx/5BYMKVK75eVUCZjdrVhvVPPQHXGVrRwagGrinGtfPs5E7y1YKyF1wsECqsY4LLSZWumsxJp6u7nVBmsPNetuMRjf?cluster=devnet)
+
+**Transaction Signature:** `5BYMKVK75eVUCZjdrVhvVPPQHXGVrRwagGrinGtfPs5E7y1YKyF1wsECqsY4LLSZWumsxJp6u7nVBmsPNetuMRjf`
+
+**Link:** https://solscan.io/tx/5BYMKVK75eVUCZjdrVhvVPPQHXGVrRwagGrinGtfPs5E7y1YKyF1wsECqsY4LLSZWumsxJp6u7nVBmsPNetuMRjf?cluster=devnet
 
 ### Approve Transaction
-**Signature:** [View on Solscan](https://solscan.io/tx/dQS8vTSHniVhKfWPRZcieBMGf3xe9Du4EWS1PZ2hx3uvUeRPjj2qSWnuxAgEzHRgPna8BQaCVpar3YtG9rkyraP?cluster=devnet)
+[![Solscan](https://img.shields.io/badge/View_on_Solscan-dQS8vT...-14F195?style=for-the-badge&logo=solana&logoColor=white)](https://solscan.io/tx/dQS8vTSHniVhKfWPRZcieBMGf3xe9Du4EWS1PZ2hx3uvUeRPjj2qSWnuxAgEzHRgPna8BQaCVpar3YtG9rkyraP?cluster=devnet)
+
+**Transaction Signature:** `dQS8vTSHniVhKfWPRZcieBMGf3xe9Du4EWS1PZ2hx3uvUeRPjj2qSWnuxAgEzHRgPna8BQaCVpar3YtG9rkyraP`
+
+**Link:** https://solscan.io/tx/dQS8vTSHniVhKfWPRZcieBMGf3xe9Du4EWS1PZ2hx3uvUeRPjj2qSWnuxAgEzHRgPna8BQaCVpar3YtG9rkyraP?cluster=devnet
 
 ### Execute Transaction
-**Signature:** [View on Solscan](https://solscan.io/tx/5MMWNHxohmWRP5quLa5yaKy5XeKhbgjkPhGQxZsUrMLhtkr4xSJAE5NocJkn7fhpZrNuX9RxGzizZeWtoJShnTz7?cluster=devnet)
+[![Solscan](https://img.shields.io/badge/View_on_Solscan-5MMWNH...-14F195?style=for-the-badge&logo=solana&logoColor=white)](https://solscan.io/tx/5MMWNHxohmWRP5quLa5yaKy5XeKhbgjkPhGQxZsUrMLhtkr4xSJAE5NocJkn7fhpZrNuX9RxGzizZeWtoJShnTz7?cluster=devnet)
+
+**Transaction Signature:** `5MMWNHxohmWRP5quLa5yaKy5XeKhbgjkPhGQxZsUrMLhtkr4xSJAE5NocJkn7fhpZrNuX9RxGzizZeWtoJShnTz7`
+
+**Link:** https://solscan.io/tx/5MMWNHxohmWRP5quLa5yaKy5XeKhbgjkPhGQxZsUrMLhtkr4xSJAE5NocJkn7fhpZrNuX9RxGzizZeWtoJShnTz7?cluster=devnet
 
 ## 🛠️ Development
 
